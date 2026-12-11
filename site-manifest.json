@@ -1,0 +1,10 @@
+{
+  "app": "Denge",
+  "publishedPages": {
+    "support": {
+      "tr": "support/tr/",
+      "en": "support/en/",
+      "de": "support/de/"
+    }
+  }
+}
