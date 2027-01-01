@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Neon Orbit gizlilik politikası Türkçe ve İngilizce. Neon Orbit privacy policy in Turkish and English.">
+  <meta name="description" content="Neon Orbit gizlilik politikası Türkçe ve İngilizce. Neon Orbit privacy policy in Turkish, English and German.">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
   <title>Neon Orbit · Gizlilik Politikası / Privacy Policy</title>
@@ -46,7 +46,7 @@
     }
 
     .skip:focus { transform: translateY(0); }
-    .skip-en { display: none; }
+    .skip-en, .skip-de { display: none; }
     .shell { width: min(var(--column), 100% - 2rem); margin-inline: auto; }
 
     .masthead {
@@ -134,13 +134,12 @@
     .details dd { margin: 0; overflow-wrap: anywhere; }
     .back { display: inline-block; margin-block-start: 1rem; padding-block: .5rem; }
 
-    @supports selector(body:has(:is(#en,#support):target)) {
+    @supports selector(body:has(:target)) {
       @media screen {
-        body:not(:has(#support:target)) #en:not(:target),
-        body:has(:is(#en,#support):target) #tr,
-        body:has(:is(#en,#support):target) .skip-tr { display: none; }
-        body:has(:is(#en,#support):target) .skip-en { display: inline-block; }
-        #en { border-block-start: 0; }
+        #en, #de { display: none; border-block-start: 0; }
+        body:has(:is(#en, #support, #de, #hilfe):target) :is(#tr, .skip-tr) { display: none; }
+        body:has(:is(#en, #support):target) :is(#en, .skip-en),
+        body:has(:is(#de, #hilfe):target) :is(#de, .skip-de) { display: block; }
       }
     }
 
@@ -164,12 +163,14 @@
 <body>
   <a class="skip skip-tr" href="#icerik">İçeriğe geç</a>
   <a class="skip skip-en" href="#en" lang="en">Skip to content</a>
+  <a class="skip skip-de" href="#de" lang="de">Zum Inhalt</a>
   <header class="masthead">
     <div class="shell">
       <span class="brand"><span class="brandmark" aria-hidden="true"></span>Neon Orbit</span>
       <nav class="languages" aria-label="Dil seçimi / Language">
         <a href="#tr" hreflang="tr">Türkçe</a>
         <a href="#en" lang="en" hreflang="en">English</a>
+        <a href="#de" lang="de" hreflang="de">Deutsch</a>
       </nav>
     </div>
   </header>
@@ -198,7 +199,7 @@
         <p>Uzaktan reklam ayarı kullanılan sürümlerde oyun, hangi reklam türlerinin açık olduğunu öğrenmek için ön plandayken GitHub Pages’ten küçük bir ayar dosyası ister. Bu istek reklamlar kapalıyken de yapılabilir. Oyun isteğe oyuncu kimliği, konum, bölüm, skor veya reklam tercihi eklemez. Dosya alınamazsa yeni reklam gösterilmez.</p>
         <p>Oyun, Google’ın Kullanıcı Mesajlaşma Platformu (UMP) üzerinden reklam uygunluğunu kontrol eder. UMP izin verirse uygulama, Google Mobile Ads SDK üzerinden kişiselleştirilmemiş reklam isteyebilir. Reklamlar internet bağlantısı gerektirir. Test yapılarında yerel reklam simülasyonu çevrimdışı çalışabilir.</p>
         <p>Google SDK’ları platforma, izinlere ve yapılandırmaya göre IP adresi ve IP’den yaklaşık konum, cihaz veya uygulama tanımlayıcıları, reklam gösterimleri ve etkileşimleri, performans, hata ve tanılama bilgileri ile reklam gizliliği tercihlerini işleyebilir. Google bu verileri reklam sunumu, ölçüm, sıklık sınırlama, güvenlik, dolandırıcılığı önleme ve hizmeti iyileştirme amaçlarıyla işleyebilir veya reklam hizmeti kapsamında paylaşabilir. Android yapılandırmasında reklam kimliği ve Android AdServices reklam kimliği, konu ve reklam ilişkilendirme izinleri kaldırılmıştır. SDK, platformun sunduğu diğer tanımlayıcıları işleyebilir.</p>
-        <p>Test reklamı seçeneğini Ayarlar’dan kapatabilirsiniz. UMP erişim gerektiğini bildirdiğinde Ayarlar’daki <strong>Reklam gizliliği</strong> seçeneğinden tercihlerinizi değiştirebilirsiniz.</p>
+        <p>Test reklamı seçeneğini Ayarlar’dan kapatabilirsiniz. UMP erişim gerektiğini bildirdiğinde Ayarlar’daki <strong>Reklam gizlilik seçenekleri</strong> seçeneğinden tercihlerinizi değiştirebilirsiniz.</p>
         <ul>
           <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın iş ortaklarının uygulamalarından aldığı verileri kullanması</a></li>
           <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK veri açıklaması</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK veri açıklaması</a></li>
@@ -257,7 +258,7 @@
         <p>In builds with remote ad controls, the app periodically requests a small settings file from GitHub Pages while in the foreground to check which formats are enabled. This can happen even when ads are off. The game adds no player ID, location, level, score or ad preferences to this request. If the file is unavailable, the app does not show new ads.</p>
         <p>Each ad request is gated by eligibility from Google’s User Messaging Platform (UMP). If UMP permits ad requests, the app may request non-personalized ads through the Google Mobile Ads SDK. Ads require an internet connection. Test builds may run an offline ad simulation on the device.</p>
         <p>Depending on the platform, permissions and configuration, Google’s SDKs may handle IP addresses and approximate location derived from IP addresses, device or app identifiers, ad views and interactions, performance and diagnostics, and ad privacy choices. Google may process or share these data for ad delivery, measurement, frequency capping, security, fraud prevention and service improvement. The Android configuration removes the advertising ID permission and the Android AdServices permissions for advertising ID, topics and attribution. The SDK may process other identifiers made available by the platform.</p>
-        <p>You can turn off test ads in Settings. When UMP indicates a privacy entry point is required, use <strong>Ad privacy</strong> in Settings to revisit your choices.</p>
+        <p>You can turn off test ads in Settings. When UMP indicates a privacy entry point is required, use <strong>Ad privacy options</strong> in Settings to revisit your choices.</p>
         <ul>
           <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from partner apps</a></li>
           <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK data disclosure</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK data disclosure</a></li>
@@ -291,6 +292,61 @@
         <p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-">KVKK guidance (Turkish)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/">GDPR regulation</a></p>
       </section>
       <a class="back" href="#en">Back to top</a>
+    </article>
+    <article id="de" lang="de" aria-labelledby="title-de" tabindex="-1">
+      <header>
+        <h1 id="title-de">Datenschutzerklärung</h1>
+        <p class="intro">Diese Erklärung gilt für Neon Orbit auf Android und iOS sowie für diese Webseite.</p>
+        <dl class="details">
+          <dt>Entwickler und Verantwortlicher</dt>
+          <dd>Kubilay Çelik</dd>
+          <dt>Support und Datenschutzanfragen</dt>
+          <dd><a href="mailto:denge.app.destek@gmail.com">denge.app.destek@gmail.com</a></dd>
+          <dt>Zuletzt aktualisiert</dt>
+          <dd><time datetime="2027-01-01">1. Januar 2027</time></dd>
+        </dl>
+      </header>
+      <section>
+        <h2>Dein Spielstand</h2>
+        <p>Du kannst ohne Konto und offline spielen. Neon Orbit speichert abgeschlossene Level, freigeschaltete Pakete, deinen besten Kombo-Wert, Runden, Versuche, Schüsse und Fortsetzungen nach Werbung auf deinem Gerät. Auch Sprache, Sound, Musik, Vibration und die Einstellung für Testanzeigen bleiben dort gespeichert. Das Spiel merkt sich, welche Fähigkeiten vorgestellt wurden, wie oft du sie noch einsetzen kannst und wie viele Werbeprämien du erhalten hast. So kann es deinen Fortschritt wiederherstellen, Statistiken anzeigen und die Obergrenze von drei Werbeprämien pro Fähigkeit einhalten.</p>
+        <p>Das Spiel übermittelt diese Spielstände weder an den Entwickler noch an den Werbeanbieter. Das Betriebssystem kann je nach deinen Einstellungen Sicherungskopien erstellen oder Daten auf ein neues Gerät übertragen. Dafür gelten die Bedingungen des Plattformanbieters.</p>
+      </section>
+      <section>
+        <h2>Werbung und Google</h2>
+        <p>Bei aktivierter Werbung können auf der Statistikseite Banner und nach bestimmten Siegen beim Verlassen der Ergebnisseite Vollbildanzeigen erscheinen. Du kannst freiwillig eine Anzeige ansehen, um nach einem Zusammenstoß weiterzuspielen oder eine aufgebrauchte Fähigkeit einmal aufzuladen. Du kannst das Level jederzeit ohne Werbung neu starten. In Testversionen sind Googles Beispielanzeigen standardmäßig ausgeschaltet.</p>
+        <p>Bei Ferneinstellungen für Werbung ruft die App im Vordergrund regelmäßig eine kleine Datei von GitHub Pages ab. Das kann auch bei ausgeschalteter Werbung geschehen. Die Anfrage enthält keine vom Spiel hinzugefügte Spielerkennung, Standortdaten, Level, Punktestände oder Werbepräferenzen. Ist die Datei nicht verfügbar, zeigt das Spiel keine neuen Anzeigen.</p>
+        <p>Die App prüft über Googles User Messaging Platform (UMP), ob Werbung angefordert werden darf. Wenn dies zulässig ist, kann sie über das Google Mobile Ads SDK nicht personalisierte Werbung anfordern. Dafür ist eine Internetverbindung erforderlich. In Testversionen kann Werbung lokal simuliert werden.</p>
+        <p>Je nach Plattform und Konfiguration können Google-Dienste IP-Adressen, den daraus abgeleiteten ungefähren Standort, Geräte- oder App-Kennungen, Anzeigenaufrufe, Interaktionen, Leistungs- und Diagnosedaten sowie Datenschutzeinstellungen verarbeiten und weitergeben. Dies dient der Auslieferung und Messung von Werbung, der Häufigkeitsbegrenzung, der Sicherheit, der Betrugsprävention und der Verbesserung der Dienste. Unter Android werden die Berechtigungen für die Werbe-ID sowie für die Werbe-ID, Themen und Zuordnung von AdServices entfernt. Andere Kennungen können weiterhin verfügbar sein.</p>
+        <p>Testanzeigen kannst du in den Einstellungen ausschalten. Wenn UMP es verlangt, kannst du dort unter <strong>Datenschutzoptionen für Werbung</strong> deine Auswahl ändern.</p>
+        <p><a href="https://policies.google.com/technologies/partner-sites?hl=de">Google-Datennutzung</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK</a></p>
+      </section>
+      <section>
+        <h2 id="hilfe">Support und Hosting</h2>
+        <p>Bei technischen Problemen kannst du an den <a href="mailto:denge.app.destek@gmail.com?subject=Neon%20Orbit">Support von Neon Orbit</a> schreiben. Nenne nach Möglichkeit das Level und dein Betriebssystem. Wir erhalten deine E-Mail-Adresse, deine Nachricht und freiwillige Anhänge über Gmail und verwenden diese Angaben zur Bearbeitung deiner Anfrage. Vermeide unnötige persönliche Angaben.</p>
+        <p>GitHub Pages stellt diese Seite und die Werbeeinstellungen bereit. GitHub protokolliert zum Schutz des Dienstes die IP-Adresse der Besucher. Der Entwickler setzt auf dieser Seite keine Analyseprogramme, Tracking-Codes oder Cookies ein. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Datenerhebung bei GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a></p>
+      </section>
+      <section>
+        <h2>Rechtsgrundlagen und Übermittlungen</h2>
+        <p>Spielstände entstehen automatisch auf dem Gerät. Bei Werbe- und Einwilligungsanfragen können Daten an Google übermittelt werden. Supportdaten stammen aus deinen Nachrichten. Beim Abruf von Dateien können Serverprotokolle entstehen.</p>
+        <p>Gemäß Artikel 5 des türkischen Datenschutzgesetzes (KVKK) und, soweit anwendbar, Artikel 6 der DSGVO stützen wir die für das Spiel und den angeforderten Support notwendige Verarbeitung auf die Vertragserfüllung. Bei rechtlichen Anfragen können gesetzliche Pflichten gelten. Sicherheit und Missbrauchsschutz beruhen auf berechtigten Interessen, die wir mit deinen Rechten abwägen. Soweit für Werbung oder Gerätezugriffe eine Einwilligung nötig ist, ist diese die Rechtsgrundlage.</p>
+        <p>Google und GitHub können Daten in anderen Ländern, darunter den USA, verarbeiten. Für Übermittlungen gelten Artikel 9 KVKK und gegebenenfalls Kapitel V DSGVO. Informationen über Empfänger, Übermittlungsbedingungen und geltende Garantien erhältst du unter der oben genannten Adresse. <a href="https://policies.google.com/privacy/frameworks?hl=de">Hinweise von Google</a></p>
+      </section>
+      <section>
+        <h2>Speicherdauer und Löschung</h2>
+        <p>Spielstände bleiben auf dem Gerät, bis du die App-Daten löschst oder das Spiel deinstallierst. Unter Android kannst du den Speicher der App in den Systemeinstellungen leeren. Unter iOS kannst du die App löschen. Sicherungskopien verwaltest du in den Einstellungen deines Geräts.</p>
+        <p>Supportnachrichten bleiben so lange gespeichert, wie es für die Bearbeitung, Rückfragen, gesetzliche Pflichten oder die Klärung von Streitfällen erforderlich ist. GitHub regelt die Aufbewahrung seiner Sicherheitsprotokolle in seiner Datenschutzerklärung. Löschanfragen kannst du an die angegebene E-Mail-Adresse richten. Für Google gelten dessen <a href="https://policies.google.com/technologies/retention?hl=de">Hinweise zur Aufbewahrung</a> und <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung</a>.</p>
+      </section>
+      <section>
+        <h2>Datenschutz für Kinder</h2>
+        <p>Das Spiel fragt für den Spielstand weder Alter noch Namen oder Geburtsdatum ab. Wenn ein Kind uns möglicherweise persönliche Daten übermittelt hat, kannst du eine Prüfung und gegebenenfalls Löschung über den Support anfordern. Wiederhole die Daten des Kindes nur, soweit nötig.</p>
+      </section>
+      <section>
+        <h2>Deine Rechte</h2>
+        <p>Nach Artikel 11 KVKK kannst du Auskunft über die Verarbeitung, ihre Zwecke und Empfänger im In- und Ausland verlangen. Unter den gesetzlichen Voraussetzungen kannst du die Berichtigung oder Löschung und die Benachrichtigung von Empfängern fordern, nachteiligen Ergebnissen ausschließlich automatisierter Auswertungen widersprechen und bei unrechtmäßiger Verarbeitung Schadensersatz verlangen.</p>
+        <p>Soweit die DSGVO gilt, hast du unter den jeweiligen Voraussetzungen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit. Du kannst eine Einwilligung für die Zukunft widerrufen und dich bei einer zuständigen Aufsichtsbehörde beschweren. Für Anfragen nutze die E-Mail-Adresse oben.</p>
+        <p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-">Hinweise der KVKK (Türkisch)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu">DSGVO</a></p>
+      </section>
+      <a class="back" href="#de">Nach oben</a>
     </article>
   </main>
 </body>
