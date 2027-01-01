@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "enabled": false,
+  "android": {"banner": false, "interstitial": false, "rewarded": false},
+  "ios": {"banner": false, "interstitial": false, "rewarded": false}
+}
