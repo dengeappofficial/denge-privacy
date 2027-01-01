@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Neon Orbit gizlilik politikası Türkçe ve İngilizce. Neon Orbit privacy policy in Turkish and English.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Neon Orbit · Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #080d1d;
+      --surface: #111b32;
+      --surface-deep: #0b1327;
+      --text: #eff6ff;
+      --muted: #c2cee6;
+      --line: #334567;
+      --cyan: #8bf2ff;
+      --lavender: #c5b3ff;
+      --attention: #ffe3a2;
+      --column: 51rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.66 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--cyan); text-underline-offset: .2em; }
+    a:hover { color: var(--lavender); }
+    a:focus-visible { outline: .15rem solid var(--cyan); outline-offset: .25rem; }
+    [id] { scroll-margin-block-start: 5.5rem; }
+
+    .skip {
+      position: absolute;
+      z-index: 2;
+      inset: .5rem auto auto .75rem;
+      padding: .5rem .75rem;
+      background: var(--surface);
+      transform: translateY(-160%);
+    }
+
+    .skip:focus { transform: translateY(0); }
+    .skip-en { display: none; }
+    .shell { width: min(var(--column), 100% - 2rem); margin-inline: auto; }
+
+    .masthead {
+      position: sticky;
+      z-index: 1;
+      inset-block-start: 0;
+      background: var(--background);
+      border-block-end: 1px solid var(--line);
+    }
+
+    .masthead .shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .2rem 1rem;
+      padding-block: .45rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      color: var(--text);
+      font-weight: 750;
+      letter-spacing: .04em;
+    }
+
+    .brandmark {
+      position: relative;
+      display: inline-grid;
+      place-items: center;
+      inline-size: 1.5rem;
+      block-size: 1.5rem;
+      border: 1px solid var(--cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 .9rem #69f1ff30;
+    }
+
+    .brandmark::after {
+      content: "";
+      inline-size: 1.85rem;
+      block-size: .56rem;
+      border: 1px solid var(--lavender);
+      border-radius: 50%;
+      transform: rotate(-32deg);
+    }
+
+    .languages { display: flex; gap: .25rem; }
+    .languages a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding-inline: .6rem;
+      font-weight: 650;
+    }
+
+    article { padding-block: clamp(2.3rem, 6vw, 4.25rem); }
+    article + article { border-block-start: 1px solid var(--line); }
+    article > header { margin-block-end: 2.5rem; }
+
+    h1, h2 { line-height: 1.2; text-wrap: balance; }
+    h1 { margin: .4rem 0 1rem; font-size: clamp(2.1rem, 7vw, 3.7rem); letter-spacing: -.045em; }
+    h2 { margin: 0 0 .65rem; font-size: clamp(1.22rem, 3vw, 1.5rem); }
+    p { margin: .65rem 0; }
+    section { max-inline-size: 72ch; }
+    section + section { margin-block-start: 2.2rem; }
+    section a { overflow-wrap: anywhere; }
+    ul { margin: .65rem 0; padding-inline-start: 1.4rem; }
+    li + li { margin-block-start: .28rem; }
+    .intro { color: var(--muted); font-size: 1.08rem; }
+
+    .details {
+      display: grid;
+      grid-template-columns: minmax(8rem, .45fr) minmax(0, 1fr);
+      gap: .55rem 1.2rem;
+      margin: 1.25rem 0 0;
+      padding: 1.15rem 1.25rem;
+      border: 1px solid var(--line);
+      border-radius: .85rem;
+      background: linear-gradient(140deg, var(--surface), var(--surface-deep));
+    }
+
+    .details dt { color: var(--muted); font-weight: 650; }
+    .details dd { margin: 0; overflow-wrap: anywhere; }
+    .back { display: inline-block; margin-block-start: 1rem; padding-block: .5rem; }
+
+    @supports selector(body:has(:is(#en,#support):target)) {
+      @media screen {
+        body:not(:has(#support:target)) #en:not(:target),
+        body:has(:is(#en,#support):target) #tr,
+        body:has(:is(#en,#support):target) .skip-tr { display: none; }
+        body:has(:is(#en,#support):target) .skip-en { display: inline-block; }
+        #en { border-block-start: 0; }
+      }
+    }
+
+    @media (max-width: 35rem) {
+      .details { grid-template-columns: minmax(0, 1fr); gap: .2rem; padding: 1rem; }
+      .details dd + dt { margin-block-start: .58rem; }
+    }
+
+    @media print {
+      :root { color-scheme: light; }
+      body { color: #101828; background: #fff; }
+      .masthead, .skip, .back { display: none; }
+      .intro, .details dt { color: #101828; }
+      a { color: #153b70; }
+      .details { background: #fff; }
+      article + article { break-before: page; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip skip-tr" href="#icerik">İçeriğe geç</a>
+  <a class="skip skip-en" href="#en" lang="en">Skip to content</a>
+  <header class="masthead">
+    <div class="shell">
+      <span class="brand"><span class="brandmark" aria-hidden="true"></span>Neon Orbit</span>
+      <nav class="languages" aria-label="Dil seçimi / Language">
+        <a href="#tr" hreflang="tr">Türkçe</a>
+        <a href="#en" lang="en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="icerik" tabindex="-1">
+    <article id="tr" aria-labelledby="baslik-tr" tabindex="-1">
+      <header>
+        <h1 id="baslik-tr">Gizlilik Politikası</h1>
+        <p class="intro">Bu metin, Neon Orbit’in Android ve iOS uygulamalarındaki veri kullanımını ve bu politika sayfasını açıklar.</p>
+        <dl class="details">
+          <dt>Geliştirici ve veri sorumlusu</dt>
+          <dd>Kubilay Çelik</dd>
+          <dt>Destek ve gizlilik başvuruları</dt>
+          <dd><a href="mailto:denge.app.destek@gmail.com">denge.app.destek@gmail.com</a></dd>
+          <dt>Son güncelleme</dt>
+          <dd><time datetime="2027-01-01">1 Ocak 2027</time></dd>
+        </dl>
+      </header>
+      <section>
+        <h2>Cihazdaki oyun kayıtları</h2>
+        <p>Neon Orbit, hesap oluşturmadan ve internet bağlantısı olmadan oynanabilir. Oyun, tamamlanan bölümleri, açılan paketleri, en yüksek komboyu, tur, deneme, atış ve reklamla devam sayılarını ve dil, ses efekti, müzik, titreşim ve test reklamı tercihlerini uygulamanın cihazdaki depolama alanına yazar. Cihazda ayrıca hangi yeteneklerin tanıtıldığı, kalan kullanımları ve her yetenek için kazanılan reklam ödüllerinin sayısı saklanır. Oyun bu kayıtlarla ilerlemeyi geri yükler, tercihleri uygular, istatistikleri gösterir ve yetenek başına üç ödül sınırını uygular.</p>
+        <p>Oyun bu verileri kendi sunucusuna veya reklam sağlayıcısına göndermez. İşletim sisteminin yedekleme veya cihaz taşıma özellikleri, cihazınıza ve ayarlarınıza bağlı olarak kopya oluşturabilir. Bu özellikler platform sağlayıcınızın koşullarına tabidir.</p>
+      </section>
+      <section>
+        <h2>Reklamlar ve Google</h2>
+        <p>Android ve iOS’ta reklamlar etkinse istatistik ekranında bir banner ve bazı başarılı bölümlerin ardından sonuç ekranından çıkarken bir geçiş reklamı görebilirsiniz. Kaybedince devam etmek veya tükenen bir yeteneğe bir kullanım eklemek için ödüllü reklam izlemeyi seçebilirsiniz. Her zaman reklam izlemeden yeniden deneyebilirsiniz. Test sürümlerinde Google’ın örnek reklamları varsayılan olarak kapalıdır.</p>
+        <p>Uzaktan reklam ayarı kullanılan sürümlerde oyun, hangi reklam türlerinin açık olduğunu öğrenmek için ön plandayken GitHub Pages’ten küçük bir ayar dosyası ister. Bu istek reklamlar kapalıyken de yapılabilir. Oyun isteğe oyuncu kimliği, konum, bölüm, skor veya reklam tercihi eklemez. Dosya alınamazsa yeni reklam gösterilmez.</p>
+        <p>Oyun, Google’ın Kullanıcı Mesajlaşma Platformu (UMP) üzerinden reklam uygunluğunu kontrol eder. UMP izin verirse uygulama, Google Mobile Ads SDK üzerinden kişiselleştirilmemiş reklam isteyebilir. Reklamlar internet bağlantısı gerektirir. Test yapılarında yerel reklam simülasyonu çevrimdışı çalışabilir.</p>
+        <p>Google SDK’ları platforma, izinlere ve yapılandırmaya göre IP adresi ve IP’den yaklaşık konum, cihaz veya uygulama tanımlayıcıları, reklam gösterimleri ve etkileşimleri, performans, hata ve tanılama bilgileri ile reklam gizliliği tercihlerini işleyebilir. Google bu verileri reklam sunumu, ölçüm, sıklık sınırlama, güvenlik, dolandırıcılığı önleme ve hizmeti iyileştirme amaçlarıyla işleyebilir veya reklam hizmeti kapsamında paylaşabilir. Android yapılandırmasında reklam kimliği ve Android AdServices reklam kimliği, konu ve reklam ilişkilendirme izinleri kaldırılmıştır. SDK, platformun sunduğu diğer tanımlayıcıları işleyebilir.</p>
+        <p>Test reklamı seçeneğini Ayarlar’dan kapatabilirsiniz. UMP erişim gerektiğini bildirdiğinde Ayarlar’daki <strong>Reklam gizliliği</strong> seçeneğinden tercihlerinizi değiştirebilirsiniz.</p>
+        <ul>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın iş ortaklarının uygulamalarından aldığı verileri kullanması</a></li>
+          <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK veri açıklaması</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK veri açıklaması</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 id="destek">Destek talepleri ve politika sayfası</h2>
+        <p>Teknik yardım için <a href="mailto:denge.app.destek@gmail.com?subject=Neon%20Orbit">Neon Orbit desteğine yazın</a>. Sorunun yaşandığı bölümü ve telefonunuzun işletim sistemini belirtmeniz yardımcı olur.</p>
+        <p>Destek veya gizlilik başvurusu gönderdiğinizde e-posta adresinizi, mesajınızı ve eklediğiniz dosyaları Gmail üzerinden alırız. Bunları yanıt vermek ve sorunu çözmek için kullanırız. Lütfen gereksiz kişisel bilgi göndermeyin.</p>
+        <p>Bu sayfa ve reklam ayarı dosyası GitHub Pages’te barındırılır. GitHub, bağlantı kurulduğunda güvenlik amacıyla IP adresini kaydeder. Sayfada yayıncıya ait analiz, takip kodu veya çerez bulunmaz. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages’in veri kullanımı</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik bildirimi</a></p>
+      </section>
+      <section>
+        <h2>Hukuki sebepler ve aktarımlar</h2>
+        <p>Oyun kayıtları cihazda otomatik oluşur. Reklam verileri, reklam ve onay istekleri sırasında Google’a iletilebilir. Destek verileri, gönderdiğiniz iletişim üzerinden alınır. Site günlükleri, barındırma yapılandırmasına göre sayfa istekleri sırasında oluşabilir.</p>
+        <p>KVKK madde 5 ve uygulanabildiğinde GDPR madde 6 kapsamında, oyun ve talep ettiğiniz destek için gerekli işlemlerde hizmet sözleşmesinin ifası, yasal başvurularda hukuki yükümlülükler, hizmet güvenliği ve kötüye kullanımın önlenmesinde haklarınızla dengelenen meşru menfaat esas alınır. Reklam veya cihaz erişimi için rıza gereken durumlarda ilgili işlemin dayanağı rızanızdır.</p>
+        <p>Google ve GitHub hizmetleri, verilerin Türkiye dışında, ABD dahil başka ülkelerde işlenmesini gerektirebilir. Yurt dışına aktarımlar KVKK madde 9 ve uygulanabildiğinde GDPR Bölüm V kapsamındaki koşullara tabidir. Hizmetinize ilişkin alıcılar, aktarım koşulları ve geçerli güvenceler hakkında bilgi almak için yukarıdaki adrese yazabilirsiniz. <a href="https://policies.google.com/privacy/frameworks?hl=tr">Google’ın aktarım açıklaması</a></p>
+      </section>
+      <section>
+        <h2>Saklama ve silme</h2>
+        <p>Oyun kayıtları cihazda, siz uygulama verisini temizleyene veya uygulamayı silene kadar saklanır. Android’de sistem ayarlarından Neon Orbit’in uygulama verisini temizleyebilirsiniz. iOS’ta uygulamayı silerek yerel kaydı kaldırabilirsiniz. Platform yedeklerini cihazınızın yedekleme ayarlarından yönetebilirsiniz.</p>
+        <p>Destek yazışmalarını talebin çözümü, gerekli takip ve varsa yasal yükümlülükler veya uyuşmazlıklar için gereken süreyle saklarız. GitHub kendi güvenlik kayıtlarının saklama süresini gizlilik bildirimine göre belirler. Bu veriler hakkında silme talebini yukarıdaki gizlilik kanalından iletebilirsiniz. Google’ın kendi hizmetlerinde tuttuğu veriler için <a href="https://policies.google.com/technologies/retention?hl=tr">Google’ın saklama açıklaması</a> ve <a href="https://policies.google.com/privacy?hl=tr">gizlilik politikası</a> kullanılabilir.</p>
+      </section>
+      <section>
+        <h2>Çocukların gizliliği</h2>
+        <p>Oyun, ilerlemeyi kaydederken yaş, isim veya doğum tarihi istemez. Bir çocuğun kişisel bilgilerini bizimle paylaştığını düşünüyorsanız inceleme ve gerektiğinde silme talebi için destek adresine yazabilirsiniz. Çocuğun bilgilerini mesajınızda gereksiz yere tekrarlamayın.</p>
+      </section>
+      <section>
+        <h2>Haklarınız ve başvuru</h2>
+        <p>KVKK’nın 11. maddesi kapsamında kişisel verilerinizin işlenip işlenmediğini ve amacına uygun kullanılıp kullanılmadığını öğrenebilir, işleme ve verilerin aktarıldığı yurt içi veya yurt dışındaki alıcılar hakkında bilgi isteyebilirsiniz. Şartları oluştuğunda düzeltme veya silme ve bunun alıcılara bildirilmesini isteyebilir, aleyhinize olan münhasıran otomatik analiz sonuçlarına itiraz edebilir ve hukuka aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz.</p>
+        <p>GDPR uygulandığında koşullarına göre erişim, düzeltme, silme, işlemeyi kısıtlama, itiraz ve taşınabilirlik haklarınız vardır. Rızaya dayalı işlemlerde rızanızı ileriye dönük geri çekebilir ve yetkili denetim makamına şikâyette bulunabilirsiniz. Başvurunuzu bu metnin başındaki gizlilik kanalına iletebilirsiniz.</p>
+        <p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-">KVKK aydınlatma yükümlülüğü</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/">GDPR düzenlemesi</a></p>
+      </section>
+      <a class="back" href="#tr">Başa dön</a>
+    </article>
+    <article id="en" lang="en" aria-labelledby="title-en" tabindex="-1">
+      <header>
+        <h1 id="title-en">Privacy Policy</h1>
+        <p class="intro">This policy explains how Neon Orbit uses data in its Android and iOS apps and on this policy page.</p>
+        <dl class="details">
+          <dt>Developer and data controller</dt>
+          <dd>Kubilay Çelik</dd>
+          <dt>Support and privacy requests</dt>
+          <dd><a href="mailto:denge.app.destek@gmail.com">denge.app.destek@gmail.com</a></dd>
+          <dt>Last updated</dt>
+          <dd><time datetime="2027-01-01">1 January 2027</time></dd>
+        </dl>
+      </header>
+      <section>
+        <h2>Game records on your device</h2>
+        <p>You can play Neon Orbit offline without creating an account. The game saves completed levels, unlocked packs, your best combo, round, attempt, shot and rewarded-continue counts, and your language, sound effects, music, vibration and test-ad preferences in app storage on your device. It also saves which special abilities have been introduced, their remaining uses and the number of ad rewards earned for each ability on your device. The game uses these records to restore progress, apply your choices, display statistics and enforce the limit of three rewards per ability.</p>
+        <p>The game does not send these records to a publisher server or the ad provider. Operating-system backup and device transfer features may make copies, depending on your device and settings. These features are subject to your platform provider’s terms.</p>
+      </section>
+      <section>
+        <h2>Advertising and Google</h2>
+        <p>When ads are enabled on Android or iOS, you may see a banner on the statistics screen and an interstitial when leaving the results screen after certain wins. You may choose to watch a rewarded ad to continue after a collision or restore one use of a depleted ability. You can always retry without watching an ad. Google’s sample ads are off by default in test builds.</p>
+        <p>In builds with remote ad controls, the app periodically requests a small settings file from GitHub Pages while in the foreground to check which formats are enabled. This can happen even when ads are off. The game adds no player ID, location, level, score or ad preferences to this request. If the file is unavailable, the app does not show new ads.</p>
+        <p>Each ad request is gated by eligibility from Google’s User Messaging Platform (UMP). If UMP permits ad requests, the app may request non-personalized ads through the Google Mobile Ads SDK. Ads require an internet connection. Test builds may run an offline ad simulation on the device.</p>
+        <p>Depending on the platform, permissions and configuration, Google’s SDKs may handle IP addresses and approximate location derived from IP addresses, device or app identifiers, ad views and interactions, performance and diagnostics, and ad privacy choices. Google may process or share these data for ad delivery, measurement, frequency capping, security, fraud prevention and service improvement. The Android configuration removes the advertising ID permission and the Android AdServices permissions for advertising ID, topics and attribution. The SDK may process other identifiers made available by the platform.</p>
+        <p>You can turn off test ads in Settings. When UMP indicates a privacy entry point is required, use <strong>Ad privacy</strong> in Settings to revisit your choices.</p>
+        <ul>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from partner apps</a></li>
+          <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK data disclosure</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK data disclosure</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 id="support">Support requests and this page</h2>
+        <p>For technical help, <a href="mailto:denge.app.destek@gmail.com?subject=Neon%20Orbit">email Neon Orbit support</a>. Include the level and your phone’s operating system if relevant.</p>
+        <p>When you send a support or privacy request, we receive your email address, message and any attachments through Gmail. We use these to reply and resolve your request. Please leave out unnecessary personal information.</p>
+        <p>GitHub Pages hosts this page and the ad settings file. GitHub logs the IP address of visitors for security. The publisher has added no analytics, tracking code or cookies to this page. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a></p>
+      </section>
+      <section>
+        <h2>Legal bases and transfers</h2>
+        <p>The app creates game records automatically on your device. Ad and consent requests may transmit data to Google. Support data comes from communications you send. Page requests may generate technical logs, depending on the hosting configuration.</p>
+        <p>Under Article 5 of Türkiye’s Personal Data Protection Law (KVKK) and, where applicable, Article 6 of the GDPR, processing necessary to provide the game and requested support relies on performance of the service contract. Legal requests may require compliance with legal obligations. Protecting the service and preventing abuse rely on legitimate interests balanced against your rights. Where consent is required for advertising or device access, the basis is your consent.</p>
+        <p>Using Google and GitHub services may involve processing outside Türkiye, including in the United States. Cross-border transfers are subject to Article 9 of the KVKK and, where applicable, Chapter V of the GDPR. Contact us for information about the recipients, transfer conditions and safeguards applicable to your use of the service. <a href="https://policies.google.com/privacy/frameworks">Google’s transfer information</a></p>
+      </section>
+      <section>
+        <h2>Retention and deletion</h2>
+        <p>Game records stay on the device until you clear app data or delete the app. On Android, clear Neon Orbit’s app data through your device settings. On iOS, delete the app to remove the local record. You can manage any platform backups through your device’s backup settings.</p>
+        <p>We retain support correspondence for as long as needed to resolve and follow up on the request and to meet any applicable legal obligations or resolve disputes. GitHub determines retention of its security logs under its privacy statement. Use the privacy contact above to request deletion of these data. For information Google holds in its own services, see <a href="https://policies.google.com/technologies/retention?hl=en">Google’s data retention explanation</a> and <a href="https://policies.google.com/privacy?hl=en">privacy policy</a>.</p>
+      </section>
+      <section>
+        <h2>Children’s privacy</h2>
+        <p>The game does not ask for a name, age or date of birth to save progress. If you think a child has shared personal information with us, contact support so we can review the request and delete the information where appropriate. Please avoid repeating the child’s details unnecessarily.</p>
+      </section>
+      <section>
+        <h2>Your rights and how to contact us</h2>
+        <p>Under Article 11 of the KVKK, you can ask whether and why your personal data are processed, whether they are used for the stated purposes, and which recipients in Türkiye or abroad receive them. When the legal conditions are met, you can request correction or erasure and notification to recipients, object to adverse results produced solely through automated analysis, and seek compensation for damage caused by unlawful processing.</p>
+        <p>Where the GDPR applies, you may have rights to access, correct or erase your data, restrict or object to processing, and receive portable data. You can withdraw consent for future processing when consent is the legal basis and lodge a complaint with the competent supervisory authority. Submit requests through the privacy contact at the top of this policy.</p>
+        <p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-">KVKK guidance (Turkish)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/">GDPR regulation</a></p>
+      </section>
+      <a class="back" href="#en">Back to top</a>
+    </article>
+  </main>
+</body>
+</html>
